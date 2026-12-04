@@ -4,17 +4,17 @@
   <name>System95</name>
   <summary>The classic Windows 95 look</summary>
   <description>
-    <p>The Windows 95 look for COSMIC: the classic gray colors and square corners, the Chicago95 icons, the W95FA interface font, and a clouds wallpaper.</p>
+    <p>The Windows 95 look for COSMIC: the classic gray colors and square corners, the Chicago95 icons and cursors, the W95FA interface font, and a clouds wallpaper.</p>
   </description>
   <metadata_license>CC0-1.0</metadata_license>
   <project_license>GPL-3.0-or-later</project_license>
   <icon type="stock">preferences-other-symbolic</icon>
   <custom>
     <value key="x-cosmic-format">1</value>
-    <value key="x-cosmic-version">1.0.0</value>
+    <value key="x-cosmic-version">1.1.0</value>
     <value key="x-cosmic-slug">system95</value>
     <value key="x-cosmic-mode">light</value>
     <value key="x-cosmic-parts">Theme,Builder,Background</value>
-    <value key="x-cosmic-assets">[(id:"io.github.hojjatabdollahi.cxc-system95.wallpapers",kind:Wallpaper,path:"data/cosmic/system95/wallpapers",name:"system95"),(id:"io.github.hojjatabdollahi.cxc-system95.icons",kind:IconTheme,path:"data/icons/io.github.hojjatabdollahi.cxc-system95.icons",name:"Chicago95"),(id:"io.github.hojjatabdollahi.cxc-system95.fonts.w95fa",kind:Font,path:"data/fonts/io.github.hojjatabdollahi.cxc-system95.fonts.w95fa",name:"W95FA")]</value>
+    <value key="x-cosmic-assets">[(id:"io.github.hojjatabdollahi.cxc-system95.wallpapers",kind:Wallpaper,path:"data/cosmic/system95/wallpapers",name:"system95"),(id:"io.github.hojjatabdollahi.cxc-system95.icons",kind:IconTheme,path:"data/icons/io.github.hojjatabdollahi.cxc-system95.icons",name:"Chicago95"),(id:"io.github.hojjatabdollahi.cxc-system95.cursors",kind:CursorTheme,path:"data/icons/io.github.hojjatabdollahi.cxc-system95.cursors",name:"Chicago 95 Standard"),(id:"io.github.hojjatabdollahi.cxc-system95.fonts.w95fa",kind:Font,path:"data/fonts/io.github.hojjatabdollahi.cxc-system95.fonts.w95fa",name:"W95FA")]</value>
   </custom>
 </component>
