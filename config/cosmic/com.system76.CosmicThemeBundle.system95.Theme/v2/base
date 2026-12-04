@@ -393,7 +393,7 @@
     control_tint: Some("#C0C0C0FF"),
     text_tint: Some("#C0C0C0FF"),
     icon_theme: "io.github.hojjatabdollahi.cxc-system95.icons",
-    cursor_theme: None,
+    cursor_theme: Some("io.github.hojjatabdollahi.cxc-system95.cursors"),
     font: (
         family: "W95FA",
         weight: Normal,
